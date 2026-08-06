@@ -3,6 +3,13 @@
 > **Pendente:** tema do grupo ainda não definido. Preencha os campos entre
 > colchetes com o tema real antes da entrega da tag `aula-02`.
 
+## Grupo
+- Herivelto Sobanski
+- Will Solarevicz
+- Pedro Farias
+- Dyullio Les
+- Luis Guilherme
+
 ## 1. Objetivo
 [Uma frase dizendo o que o sistema faz e para quem.]
 
